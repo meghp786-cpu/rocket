@@ -5,11 +5,17 @@ using UnityEngine.SceneManagement;
 
 public class CollisionHandiler : MonoBehaviour
 {
+    
     private AudioSource audiosource;
+    [Header("SFX")]
     [SerializeField] private AudioClip sfxFinish;
     [SerializeField] private AudioClip sfxDestroy;
+
+    [Header("VFX")]
     [SerializeField] private ParticleSystem vfxFinish;
     [SerializeField] private ParticleSystem vfxDestroy;
+
+    [Header("TimeDelay")]
     [SerializeField] float delayTime = 2f;
     bool Controllable = false;
     private void Start()
